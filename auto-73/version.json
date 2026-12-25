@@ -1,0 +1,13 @@
+{
+ "code": 73,
+ "name": "2.4.48-auto",
+ "url": "https://raw.githubusercontent.com/ssteemix509/JOEX2-UPDATES/main/auto-73/JOEX2-Auto.apk",
+ "sha256": "e780cbfdd797cf774c61a6ff8ac12a55f3ec9df9013a59dc4ed41c94ea1dae43",
+ "size": 25925050,
+ "notes": [
+  "Five new games: Neon Pinball, Strike Zone, Number Shuffle, Parking Escape and Reflex Arena",
+  "The robot plays all five, at every level from Beginner to Insane",
+  "They have the sounds of the real thing: flippers and bumpers, rolling ball and pins, sliding tiles, cars",
+  "Updates now download from GitHub"
+ ]
+}
