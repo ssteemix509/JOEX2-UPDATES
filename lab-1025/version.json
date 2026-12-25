@@ -1,0 +1,13 @@
+{
+ "code": 1025,
+ "name": "2.4.47 Lab1",
+ "url": "https://raw.githubusercontent.com/ssteemix509/JOEX2-UPDATES/main/lab-1025/JOEX2-Lab.apk",
+ "sha256": "169e0bf9b35b769715fd0175972e81b00a4c5f221d90786ba33becfc418c4afa",
+ "size": 21843329,
+ "notes": [
+  "Six new games: Skybound, Perfect Stack, Spiral Drop, Prism Bounce, Four in Line and Color Links",
+  "Ludo: a banner shows who plays and who rolls next, and a single possible move or a capture plays by itself",
+  "Color Links: solve a level to unlock the next one",
+  "Skybound: set the steering with a slider in Settings"
+ ]
+}
