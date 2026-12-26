@@ -1,0 +1,11 @@
+{
+ "code": 126,
+ "name": "2.4.51",
+ "url": "https://raw.githubusercontent.com/ssteemix509/JOEX2-UPDATES/main/hub-126/JOEX2-Space.apk",
+ "sha256": "ec616f8466c1eb8e27b6a615bb96c226a8ffb9535c48ae61e6f50ceae136b09f",
+ "size": 24700322,
+ "notes": [
+  "Leaderboards for Rider and Trailbound (and every new game): Ranks, then the game",
+  "More games: update Rider and Trailbound to get on the board"
+ ]
+}

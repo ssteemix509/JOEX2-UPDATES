@@ -1,0 +1,11 @@
+{
+ "code": 75,
+ "name": "2.4.51-auto",
+ "url": "https://raw.githubusercontent.com/ssteemix509/JOEX2-UPDATES/main/auto-75/JOEX2-Auto.apk",
+ "sha256": "534d10285869909db3470bb2b18d7fd66443e1447e487cdc78a38fd25dc41f70",
+ "size": 25978336,
+ "notes": [
+  "Leaderboards for Rider and Trailbound (and every new game): Ranks, then the game",
+  "More games: update Rider and Trailbound to get on the board"
+ ]
+}
