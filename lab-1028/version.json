@@ -1,0 +1,12 @@
+{
+ "code": 1028,
+ "name": "2.4.50 Lab1",
+ "url": "https://raw.githubusercontent.com/ssteemix509/JOEX2-UPDATES/main/lab-1028/JOEX2-Lab.apk",
+ "sha256": "da0adc9de215da97629fb51212bcf498d99302a19e8599aec8dbb4c4de3c2902",
+ "size": 24704418,
+ "notes": [
+  "Games page: put the games in order (A-Z, recently added, most played) and pin the ones you want on top",
+  "Settings: \u201cCheck for update\u201d, no need to close the app",
+  "More games: small fixes, and on the iPad too"
+ ]
+}
