@@ -1,0 +1,12 @@
+{
+ "code": 125,
+ "name": "2.4.50",
+ "url": "https://raw.githubusercontent.com/ssteemix509/JOEX2-UPDATES/main/hub-125/JOEX2-Space.apk",
+ "sha256": "eb66349aa063fd59003370c5e4f490a18b3780b5b6c90b65fe0331d4ab38a64d",
+ "size": 24692130,
+ "notes": [
+  "More games: download Rider and Trailbound without updating the app",
+  "Games page: put the games in order (A-Z, recently added, most played) and pin the ones you want on top",
+  "Settings: \u201cCheck for update\u201d, no need to close the app"
+ ]
+}

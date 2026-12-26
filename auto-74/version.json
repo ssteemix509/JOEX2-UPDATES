@@ -1,0 +1,14 @@
+{
+ "code": 74,
+ "name": "2.4.50-auto",
+ "url": "https://raw.githubusercontent.com/ssteemix509/JOEX2-UPDATES/main/auto-74/JOEX2-Auto.apk",
+ "sha256": "6185ede50057df49c43f937c8e8a95e1dcef501a1ab7c6b9522d3b739f870ed0",
+ "size": 25974240,
+ "notes": [
+  "More games: download Rider and Trailbound without updating the app. Each brings its own robot, and so will new games",
+  "Games page: put the games in order (A-Z, recently added, most played) and pin the ones you want on top",
+  "Settings: \u201cCheck for update\u201d, no need to close the app",
+  "Ludo: a pawn moves by itself only when it is the last one to bring home. With 2 or more pawns that can move, tap the one you want",
+  "Fixed: after you resume a Ludo game, the robot plays on at once"
+ ]
+}
