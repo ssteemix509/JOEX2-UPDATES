@@ -1,0 +1,11 @@
+{
+ "code": 124,
+ "name": "2.4.49",
+ "url": "https://raw.githubusercontent.com/ssteemix509/JOEX2-UPDATES/main/hub-124/JOEX2-Space.apk",
+ "sha256": "c4c4fb6dfea95e4dd95a3c58574a6c6293f52ca1447d8cbc7e991408df2759f6",
+ "size": 24630652,
+ "notes": [
+  "Ludo: you choose every move yourself. A pawn moves by itself only when it is the last one you have to bring home",
+  "Ludo: when 2 or more pawns can move, no more questions or hints: just tap the pawn you want"
+ ]
+}
