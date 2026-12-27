@@ -1,0 +1,13 @@
+{
+ "code": 76,
+ "name": "2.4.52-auto",
+ "url": "https://raw.githubusercontent.com/ssteemix509/JOEX2-UPDATES/main/auto-76/JOEX2-Auto.apk",
+ "sha256": "c3193d74b620a117976d2c7416add6cee6f6bef10bd9df969cacbfb912ec584a",
+ "size": 26002974,
+ "notes": [
+  "Online play for downloaded games that support it: invite friends, up to 4 players",
+  "2 new games in More games: Street Velocity and Hill Rush",
+  "Leaderboards for 12 more games: Pinball, Number Shuffle, Classic Snake, 2048, Pac-Man, Football and others",
+  "Puzzle scores combine difficulty, time and moves"
+ ]
+}

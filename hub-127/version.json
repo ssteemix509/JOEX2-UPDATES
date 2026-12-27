@@ -1,0 +1,13 @@
+{
+ "code": 127,
+ "name": "2.4.52",
+ "url": "https://raw.githubusercontent.com/ssteemix509/JOEX2-UPDATES/main/hub-127/JOEX2-Space.apk",
+ "sha256": "5dc21fb9d89062055a3df350f77ace4b5e48c3974e20b36972eac4217e2c89f3",
+ "size": 24724960,
+ "notes": [
+  "Online play for downloaded games that support it: invite friends, up to 4 players",
+  "2 new games in More games: Street Velocity and Hill Rush",
+  "Leaderboards for 12 more games: Pinball, Number Shuffle, Classic Snake, 2048, Pac-Man, Football and others",
+  "Puzzle scores combine difficulty, time and moves"
+ ]
+}
