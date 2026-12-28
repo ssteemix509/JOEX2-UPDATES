@@ -1,0 +1,13 @@
+{
+ "code": 130,
+ "name": "2.4.55",
+ "url": "https://raw.githubusercontent.com/ssteemix509/JOEX2-UPDATES/main/hub-130/JOEX2-Space.apk",
+ "sha256": "b50f945f52f66364aca8761fa8e19cc0bdfece19522f9fa67a8721c94b7df74c",
+ "size": 24839711,
+ "notes": [
+  "Ludo 2 v 2 online: 4 players, everybody picks a seat and so the partner, in Classic, 2 dice or Same Dice",
+  "Ludo 2 v 2 now in Same Dice too",
+  "Same Dice: capture the pawn of the player who rolled a double and his extra roll is yours",
+  "Kazino and V\u00f2l\u00e8 Pil with 3 or 4 players: against 1, 2 or 3 computers, or online with friends"
+ ]
+}

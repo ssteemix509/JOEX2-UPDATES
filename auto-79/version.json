@@ -1,0 +1,13 @@
+{
+ "code": 79,
+ "name": "2.4.55-auto",
+ "url": "https://raw.githubusercontent.com/ssteemix509/JOEX2-UPDATES/main/auto-79/JOEX2-Auto.apk",
+ "sha256": "8ee8a0d71791e7aa8a28d869c93b0cc0ec329808ea2dc08fbb3c9e4f0eaf316f",
+ "size": 26113629,
+ "notes": [
+  "Ludo 2 v 2 online: 4 players, everybody picks a seat and so the partner, in Classic, 2 dice or Same Dice",
+  "Ludo 2 v 2 now in Same Dice too",
+  "Same Dice: capture the pawn of the player who rolled a double and his extra roll is yours",
+  "Kazino and V\u00f2l\u00e8 Pil with 3 or 4 players: against 1, 2 or 3 computers, or online with friends"
+ ]
+}
