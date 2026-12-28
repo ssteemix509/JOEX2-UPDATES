@@ -1,0 +1,12 @@
+{
+ "code": 1032,
+ "name": "2.4.54 Lab1",
+ "url": "https://raw.githubusercontent.com/ssteemix509/JOEX2-UPDATES/main/lab-1032/JOEX2-Lab.apk",
+ "sha256": "e9e2359dc0f4ccff15e6cd7af885f8b478f981eb4499d765241bb9ba75a0e2e8",
+ "size": 24786463,
+ "notes": [
+  "Ping in ms, always on screen, in menus and games",
+  "Fixed: the Admin page now opens in the Android app",
+  "Snake online rooms take 4 players"
+ ]
+}
