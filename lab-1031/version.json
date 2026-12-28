@@ -1,0 +1,11 @@
+{
+ "code": 1031,
+ "name": "2.4.53 Lab1",
+ "url": "https://raw.githubusercontent.com/ssteemix509/JOEX2-UPDATES/main/lab-1031/JOEX2-Lab.apk",
+ "sha256": "e3543bdfdd7e4783d415cd6f1c7c65e4cb141b04b49e72ace6df647a9d0d8b8f",
+ "size": 24778208,
+ "notes": [
+  "Show FPS: a switch in Settings, and in the games' own settings",
+  "Leaderboards for 12 more games (already on Hub and Auto)"
+ ]
+}
