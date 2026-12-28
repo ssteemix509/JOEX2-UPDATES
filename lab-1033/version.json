@@ -1,0 +1,11 @@
+{
+ "code": 1033,
+ "name": "2.4.54 Lab2",
+ "url": "https://raw.githubusercontent.com/ssteemix509/JOEX2-UPDATES/main/lab-1033/JOEX2-Lab.apk",
+ "sha256": "753c72f9a6acac32cf264ff1b5975f935e7a651e27d168fa35677d44bf2b7826",
+ "size": 24790559,
+ "notes": [
+  "Ping and FPS moved to the top, easy to read, in menus and games",
+  "Show FPS now works in every game and in the menus"
+ ]
+}
