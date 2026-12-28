@@ -1,0 +1,11 @@
+{
+ "code": 131,
+ "name": "2.4.56",
+ "url": "https://raw.githubusercontent.com/ssteemix509/JOEX2-UPDATES/main/hub-131/JOEX2-Space.apk",
+ "sha256": "c8b237b0d65603b69190ccca422d10aa1cdbaa5d2c514ce38ada0c7254a251ce",
+ "size": 24851999,
+ "notes": [
+  "Voice chat for the whole table: up to 4 players hear each other in Ludo 2 v 2, Kazino and V\u00f2l\u00e8 Pil online",
+  "Ludo 2 v 2: new button to talk to your partner only, the others hear nothing"
+ ]
+}

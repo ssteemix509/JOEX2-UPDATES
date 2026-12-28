@@ -1,0 +1,11 @@
+{
+ "code": 80,
+ "name": "2.4.56-auto",
+ "url": "https://raw.githubusercontent.com/ssteemix509/JOEX2-UPDATES/main/auto-80/JOEX2-Auto.apk",
+ "sha256": "22799d9469db0c140661758959aae1803a7e80475f4a0cb3023a8d3ae874c666",
+ "size": 26125917,
+ "notes": [
+  "Voice chat for the whole table: up to 4 players hear each other in Ludo 2 v 2, Kazino and V\u00f2l\u00e8 Pil online",
+  "Ludo 2 v 2: new button to talk to your partner only, the others hear nothing"
+ ]
+}
