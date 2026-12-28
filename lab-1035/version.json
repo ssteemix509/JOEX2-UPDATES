@@ -1,0 +1,12 @@
+{
+ "code": 1035,
+ "name": "2.4.54 Lab4",
+ "url": "https://raw.githubusercontent.com/ssteemix509/JOEX2-UPDATES/main/lab-1035/JOEX2-Lab.apk",
+ "sha256": "3f39c53e04d07099bd470ebd0a82dc6fe1f3d5100260145338b0fc881339e3be",
+ "size": 24794655,
+ "notes": [
+  "Every game in More games now has an Exit button in its main menu (update each game there)",
+  "Neon Pinball: the Exit button now shows on a sideways phone",
+  "Sling Masters: aim only from your hero, drag to look around, plays sideways"
+ ]
+}

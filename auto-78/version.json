@@ -1,0 +1,12 @@
+{
+ "code": 78,
+ "name": "2.4.54-auto",
+ "url": "https://raw.githubusercontent.com/ssteemix509/JOEX2-UPDATES/main/auto-78/JOEX2-Auto.apk",
+ "sha256": "f7bcd0171a9c2e5d318fbac516ddbad2de217e7b8437ea3ff6d6ec9e30417758",
+ "size": 26064477,
+ "notes": [
+  "Every game in More games now has an Exit button in its main menu (update each game there)",
+  "Neon Pinball: the Exit button now shows on a sideways phone",
+  "Sling Masters: aim only from your hero, drag to look around, plays sideways"
+ ]
+}
