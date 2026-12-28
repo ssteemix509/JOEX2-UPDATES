@@ -1,0 +1,15 @@
+{
+ "code": 128,
+ "name": "2.4.54",
+ "url": "https://raw.githubusercontent.com/ssteemix509/JOEX2-UPDATES/main/hub-128/JOEX2-Space.apk",
+ "sha256": "36ace175b410aa93ea2a9604b316fc6850b2d64dad8db7221ef806a436935b04",
+ "size": 24782367,
+ "notes": [
+  "Ludo: 2 v 2 teams (partners never capture each other), also online",
+  "Ping and FPS at the top of the screen, in menus and games",
+  "Show FPS: a switch in Settings",
+  "All new games in More games: Sling Masters, Impossible Paths, Free Runner, Street Velocity and Hill Rush",
+  "Snake online rooms take 4 players",
+  "Fixed: the Admin page now opens in the Android app"
+ ]
+}

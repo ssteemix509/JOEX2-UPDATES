@@ -1,0 +1,12 @@
+{
+ "code": 1034,
+ "name": "2.4.54 Lab3",
+ "url": "https://raw.githubusercontent.com/ssteemix509/JOEX2-UPDATES/main/lab-1034/JOEX2-Lab.apk",
+ "sha256": "d667acd3afc6af005f42f3b03e7d1f003f2ca3f29f832dee7210cc5c9e9fe849",
+ "size": 24794655,
+ "notes": [
+  "Ludo: 2 v 2 teams (partners never capture each other), also online",
+  "Ping and FPS moved to the top, easy to read, in menus and games",
+  "Show FPS now works in every game and in the menus"
+ ]
+}
